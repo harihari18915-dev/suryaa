@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5faf8">
+  <meta name="description" content="Thoughtful everyday healthcare, wellness and personal care essentials, delivered with care.">
+  <title>wellnest — feel good, every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Your everyday essentials, delivered with care <span aria-hidden="true">✦</span> Free delivery on orders over $50</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="wellnest home"><span class="brand-mark" aria-hidden="true">w</span>wellnest<span class="brand-period">.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a>
+      <a href="#shop" data-nav-category="Personal Care">Personal care</a>
+      <a href="#shop" data-nav-category="First Aid">First aid</a>
+      <a href="#shop" data-nav-category="Wellness">Wellness</a>
+      <a href="#shop" data-nav-category="Health Devices">Health devices</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="Focus product search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      </button>
+      <button class="cart-button" id="open-cart" aria-label="Open shopping cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span>Bag</span><span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> A little better, every day</span>
+        <h1>Good health<br>is a <em>daily</em> thing.</h1>
+        <p>Feel-good essentials for all the little moments that make a big difference.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><i>J</i><i>M</i><i>A</i></span><span>Loved by <strong>12,000+</strong> happy humans</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Sunlit arrangement of wellness essentials">
+        <div class="hero-photo"></div>
+        <div class="hero-sticker"><span>made for</span><strong>your<br>wellbeing</strong><span class="sticker-star">✳</span></div>
+        <div class="hero-caption"><span class="caption-line"></span> Your care, your way</div>
+        <span class="hero-sparkle sparkle-one">✳</span><span class="hero-sparkle sparkle-two">✴</span>
+      </div>
+      <div class="hero-bottom-note">01 — 04 <span></span> CARE THAT FEELS LIKE YOU</div>
+    </section>
+
+    <section class="benefits" aria-label="Why shop with wellnest">
+      <div><span class="benefit-icon">✳</span><span>Thoughtfully picked</span></div>
+      <div><span class="benefit-icon">♡</span><span>Good-for-you brands</span></div>
+      <div><span class="benefit-icon">↗</span><span>At your door, pronto</span></div>
+      <div><span class="benefit-icon">☼</span><span>Care that feels personal</span></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">The feel-good edit</span>
+          <h2>Care for your <em>everyday.</em></h2>
+        </div>
+        <a class="text-link desktop-shop-link" href="#products">All the good stuff <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="category-row" aria-label="Shop by category">
+        <button class="category-card category-all active" data-category="All" aria-pressed="true">
+          <span class="category-visual category-visual-all"><span>✳</span></span><span>All essentials</span>
+        </button>
+        <button class="category-card" data-category="Personal Care" aria-pressed="false">
+          <span class="category-visual category-visual-care"><span>♡</span></span><span>Personal care</span>
+        </button>
+        <button class="category-card" data-category="First Aid" aria-pressed="false">
+          <span class="category-visual category-visual-firstaid"><span>＋</span></span><span>First aid</span>
+        </button>
+        <button class="category-card" data-category="Wellness" aria-pressed="false">
+          <span class="category-visual category-visual-wellness"><span>☼</span></span><span>Wellness</span>
+        </button>
+        <button class="category-card" data-category="Health Devices" aria-pressed="false">
+          <span class="category-visual category-visual-devices"><span>⌁</span></span><span>Health devices</span>
+        </button>
+        <button class="category-card" data-category="Medical" aria-pressed="false">
+          <span class="category-visual category-visual-medical"><span>✚</span></span><span>Medical</span>
+        </button>
+      </div>
+
+      <div class="product-toolbar" id="products">
+        <div class="product-count"><strong id="result-count">8</strong> lovely finds</div>
+        <div class="product-controls">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="product-search" type="search" placeholder="Find your feel-good..." aria-label="Search products">
+            <kbd>/</kbd>
+          </label>
+          <label class="sort-label" for="sort-products">Sort by</label>
+          <select id="sort-products" aria-label="Sort products by price">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+          </select>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span>♡</span><h3>No matches just yet</h3><p>Try a different search or browse all of our feel-good finds.</p>
+        <button class="button button-dark" id="clear-filters">Show all products</button>
+      </div>
+    </section>
+
+    <section class="care-banner">
+      <div class="care-banner-art"><span>take a<br><em>breath.</em></span><i>✳</i></div>
+      <div class="care-banner-copy">
+        <span class="eyebrow">A note from us</span>
+        <h2>Taking care of you<br>is a <em>good look.</em></h2>
+        <p>Small rituals. Better routines. The right things, right when you need them.</p>
+        <a href="#shop" class="text-link">Find your everyday <span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="banner-doodle" aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">w</span>wellnest<span class="brand-period">.</span></a>
+    <span>Feel good, every day. © 2025 wellnest</span>
+    <a href="#shop">Made with care <span aria-hidden="true">♡</span></a>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <div><span class="eyebrow">Your feel-good picks</span><h2>Your bag <span id="drawer-count">(0)</span></h2></div>
+      <button class="close-cart" id="close-cart" aria-label="Close shopping cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>♡</span><h3>Your bag is taking a nap.</h3><p>Let's find a little something to help you feel good.</p><button class="button button-dark" id="continue-shopping">Explore the collection</button></div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="shipping-note"><span>✦</span> You're <strong id="shipping-remaining">$50.00</strong> away from free delivery</div>
+      <div class="shipping-progress"><span id="shipping-progress"></span></div>
+      <div class="cart-subtotal"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+      <p>Shipping and any applicable taxes are calculated at checkout.</p>
+      <button class="button button-dark checkout-button" id="checkout-button">Continue to checkout <span aria-hidden="true">↗</span></button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
